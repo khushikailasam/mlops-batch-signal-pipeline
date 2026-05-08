@@ -1,0 +1,43 @@
+2026-05-09 00:14:19,021 - INFO - Job started
+2026-05-09 00:14:19,023 - INFO - Config loaded successfully | seed=42, window=5, version=v1
+2026-05-09 00:14:19,040 - ERROR - Job failed
+Traceback (most recent call last):
+  File "/Users/khushikailasam/mlops-task/run.py", line 91, in main
+    df = load_dataset(args.input)
+  File "/Users/khushikailasam/mlops-task/run.py", line 55, in load_dataset
+    raise ValueError("Missing required column: close")
+ValueError: Missing required column: close
+2026-05-09 00:14:33,967 - INFO - Job started
+2026-05-09 00:14:33,967 - INFO - Config loaded successfully | seed=42, window=5, version=v1
+2026-05-09 00:14:33,979 - ERROR - Job failed
+Traceback (most recent call last):
+  File "/Users/khushikailasam/mlops-task/run.py", line 91, in main
+    df = load_dataset(args.input)
+  File "/Users/khushikailasam/mlops-task/run.py", line 55, in load_dataset
+    raise ValueError("Missing required column: close")
+ValueError: Missing required column: close
+2026-05-09 00:16:05,636 - INFO - Job started
+2026-05-09 00:16:05,637 - INFO - Config loaded successfully | seed=42, window=5, version=v1
+2026-05-09 00:16:05,650 - ERROR - Job failed
+Traceback (most recent call last):
+  File "/Users/khushikailasam/mlops-task/run.py", line 95, in main
+    df = load_dataset(args.input)
+  File "/Users/khushikailasam/mlops-task/run.py", line 59, in load_dataset
+    raise ValueError("Missing required column: close")
+ValueError: Missing required column: close
+2026-05-09 00:17:28,362 - INFO - Job started
+2026-05-09 00:17:28,363 - INFO - Config loaded and validated | seed=42, window=5, version=v1
+2026-05-09 00:17:28,375 - ERROR - Job failed
+Traceback (most recent call last):
+  File "/Users/khushikailasam/mlops-task/run.py", line 140, in main
+    df = load_dataset(args.input)
+  File "/Users/khushikailasam/mlops-task/run.py", line 68, in load_dataset
+    raise ValueError("Missing required column: close")
+ValueError: Missing required column: close
+2026-05-09 00:18:51,595 - INFO - Job started
+2026-05-09 00:18:51,596 - INFO - Config loaded and validated | seed=42, window=5, version=v1
+2026-05-09 00:18:51,626 - INFO - Rows loaded: 10000
+2026-05-09 00:18:51,627 - INFO - Computing rolling mean
+2026-05-09 00:18:51,629 - INFO - Generating signals
+2026-05-09 00:18:51,630 - INFO - Metrics summary: {'version': 'v1', 'rows_processed': 10000, 'metric': 'signal_rate', 'value': nan, 'latency_ms': 34, 'seed': 42, 'status': 'success'}
+2026-05-09 00:18:51,630 - INFO - Job completed successfully
